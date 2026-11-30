@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+  max-height: 100vh;
+}
+
+body
+{
+    margin: 0 25%;
+    padding: 10% 0;
+}
+
+.imgMountains
+{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+button
+{
+    width: 100%;
+    padding: 20px;
+    border: 1px solid black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: large;
+    background: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(6, 30, 150, 1) 31%, rgba(237, 221, 83, 1) 100%);
+    
+}
